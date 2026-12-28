@@ -16,3 +16,5 @@ La versión vigente es la [V1 de 22 capas](docs/SPRINT_2.md), con instalación c
 - El 28/12/2026 se verificaron copias de V0 y V1 en `exports/backups/PACE3-V*-20261228.zip`. Cada ZIP conserva el directorio original del proyecto, su manifiesto, resumen, plantilla y vista previa. Para recuperar los archivos, extraer primero en una carpeta temporal y comparar con la versión instalada antes de reemplazar nada.
 
 Git excluye todo `exports/`. Estas copias locales son respaldos de edición, no paquetes para instalar en el reloj.
+
+[Sprint 4 · Conservación de los proyectos PACE 3](docs/SPRINT_4.md) · 28/12/2026

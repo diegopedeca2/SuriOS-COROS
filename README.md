@@ -17,4 +17,4 @@ La versión vigente es la [V1 de 22 capas](docs/SPRINT_2.md), con instalación c
 
 Git excluye todo `exports/`. Estas copias locales son respaldos de edición, no paquetes para instalar en el reloj.
 
-[Sprint 4 · Conservación de los proyectos PACE 3](docs/SPRINT_4.md) · 28/12/2026
+[Sprint 4 · Conservación de los proyectos PACE 3](docs/SPRINT_4.md) · Cierre documental del 28/12/2026
